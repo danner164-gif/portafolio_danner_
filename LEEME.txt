@@ -1,0 +1,43 @@
+# LEEME - PORTAFOLIO PERSONAL
+
+**Nombre:** Danner Valencia  
+**Institución:** CENSA  
+**Programa:** Desarrollo y Análisis de Software  
+**Fecha:** 17 de diciembre de 2026
+
+## Descripción
+
+Este proyecto es un portafolio personal realizado como actividad académica. En él presento mi información personal, estudios, habilidades y algunos proyectos que he desarrollado.
+
+## Archivos
+
+- index.html: contiene la página principal.
+- consulta.html: muestra el resultado de la consulta.
+- styles.css: contiene los estilos y el diseño de la página.
+- img: carpeta donde están guardadas las imágenes.
+- media: carpeta donde está guardado el video.
+
+## Cómo abrirlo
+
+1. Abrir la carpeta del proyecto.
+2. Buscar el archivo index.html.
+3. Abrirlo con Google Chrome o cualquier navegador.
+4. Navegar por las diferentes secciones del portafolio.
+
+## Formulario
+
+El formulario utiliza el método GET y envía la información a consulta.html.
+
+Los datos se muestran en la dirección del navegador mediante parámetros de consulta. No se guardan permanentemente.
+
+## Métodos GET y POST
+
+GET permite enviar información mediante la dirección URL.
+
+POST permite enviar información sin mostrarla directamente en la dirección URL. Para guardar los datos se necesita un servidor y una base de datos.
+
+## Conclusión
+
+Este trabajo me permitió practicar HTML y CSS, aprender a organizar una página web y conocer cómo funcionan los formularios.
+
+**Autor: Danner Valencia**

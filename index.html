@@ -1,0 +1,167 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portafolio de Danner Valencia</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+    <header>
+        <h1>Danner Valencia</h1>
+        <p>Estudiante de Desarrollo y Análisis de Software</p>
+
+        <div class="foto-perfil">
+            <img src="img/mi-foto.jpg" alt="Foto de Danner Valencia">
+        </div>
+     </header>
+
+    <nav>
+        <a href="#perfil">Perfil</a>
+        <a href="#formacion">Formación</a>
+        <a href="#habilidades">Habilidades</a>
+        <a href="#proyectos">Proyectos</a>
+        <a href="#consulta">Consulta</a>
+    </nav>
+
+    <main>
+
+        <section id="perfil">
+            <h2>Sobre mí</h2>
+
+            <p>Hola, soy Danner Valencia. Actualmente estudio Desarrollo y Análisis de Software en CENSA.</p>
+
+            <p>También soy técnico en mecánica automotriz y diseñador gráfico. Me interesa la tecnología, el diseño y la solución de problemas.</p>
+        </section>
+
+        <section id="formacion">
+            <h2>Mi formación</h2>
+
+            <table>
+                <caption>Experiencias de aprendizaje</caption>
+
+            <tr>
+                    <th scope="col">Período</th>
+                    <th scope="col">Formación</th>
+                    <th scope="col">Aprendizaje</th>
+                </tr>
+
+            <tr>
+                    <td>En curso</td>
+                    <td>Desarrollo y Análisis de Software - CENSA</td>
+                    <td>Programación y desarrollo de software.</td>
+                </tr>
+
+            <tr>
+                    <td>Completado</td>
+                    <td>Técnico en Mecánica Automotriz - SENA</td>
+                    <td>Mecánica y mantenimiento de vehículos.</td>
+                </tr>
+
+                <tr>
+                    <td>Completado</td>
+                    <td>Diseño gráfico - SENA </td>
+                    <td>Diseño y comunicación visual.</td>
+                </tr>
+            </table>
+        </section>
+
+        <section id="habilidades">
+            <h2>Mis habilidades</h2>
+
+            <ul>
+                <li>HTML y CSS básico.</li>
+                <li>Programación en C#.</li>
+                <li>Windows Forms.</li>
+                <li>MySQL.</li>
+                <li>Mecánica automotriz.</li>
+                <li>Diseño gráfico.</li>
+            </ul>
+
+            <h3>Ejemplo de lo que he realizado</h3>
+
+            <p>He practicado la creación de un formulario de facturación en C# Windows Forms,
+                 bases de datos relaccionales y no relaccionales, MySQL con campos para productos y cálculos de subtotal, IVA y total.</p>
+        </section>
+
+        <section id="proyectos">
+            <h2>Mis proyectos</h2>
+
+            <article>
+                <h3>1. Sistema de facturación en C#</h3>
+
+                <img src="img/factura.png" alt="Ejemplo de sistema de facturación">
+
+                <p><strong>Objetivo:</strong> practicar la creación de una factura.</p>
+
+                <p><strong>Mi aporte:</strong> diseñar el formulario y trabajar en los cálculos.</p>
+
+                <p><strong>Resultado:</strong> una práctica para calcular subtotal, IVA y total.</p>
+
+                <a href="img/factura.png" target="_blank">Ver evidencia</a>
+            </article>
+
+            <article>
+                <h3>2. Conexión con MySQL</h3>
+
+                <img src="img/mysql.png" alt="Ejemplo de conexión con MySQL">
+
+                <p><strong>Objetivo:</strong> aprender a conectar una aplicación con una base de datos.</p>
+
+                <p><strong>Mi aporte:</strong> practicar consultas y formularios para manejar información.</p>
+
+                <p><strong>Resultado:</strong> una práctica de aprendizaje sobre manejo de datos.</p>
+            </article>
+
+            <h3>Presentación de mis proyectos</h3>
+
+            <p>En este video explicaré mis proyectos y lo que aprendí.</p>
+
+            <video controls width="400">
+                <source src="media/explica.mp4" type="video/mp4">
+                Tu navegador no puede reproducir este video.
+            </video>
+
+            <p><strong>Descripción:</strong> explicaré el proyecto de facturación, la conexión con MySQL y los conocimientos adquiridos.</p>
+        </section>
+
+        <section id="consulta">
+            <h2>Consulta</h2>
+
+            <p>Selecciona el proyecto y el tema que te interesa.</p>
+
+            <form action="consulta.html" method="get">
+
+                <label for="proyecto">Proyecto:</label>
+
+                <select id="proyecto" name="proyecto" required>
+                    <option value="">Selecciona un proyecto</option>
+                    <option value="facturacion">Sistema de facturación</option>
+                    <option value="mysql">Ejercicios de MySQL</option>
+                </select>
+
+                <label for="tema">Tema de interés:</label>
+
+                <select id="tema" name="tema" required>
+                    <option value="">Selecciona un tema</option>
+                    <option value="programacion">Programación</option>
+                    <option value="diseno">Diseño</option>
+                    <option value="aprendizaje">Aprendizaje</option>
+                </select>
+
+                <button type="submit">Enviar</button>
+
+            </form>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Portafolio de Danner Valencia - 2026</p>
+        <p>Fecha de entrega: 17 de diciembre de 2026</p>
+    </footer>
+
+</body>
+</html>
